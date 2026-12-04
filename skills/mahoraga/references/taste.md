@@ -340,6 +340,8 @@ correction comes in, add it under the right heading with the project and date, a
 
 - **A framed shot is not a page in a frame.** LabX (a Dribbble hero drawn as one glass panel on a blurred blue photo) was built as glass panels floating on a fixed backdrop; first "make the main container a lil wider pls too much of background showing", then "remove the backdrop entirely i wnat it as one clean page" (Cohescope, 2026-12-04). Take a shot's panel, type, colour and objects, but build the site as one edge-to-edge page with sections split by hairlines; the presentation frame around a Dribbble shot is not part of the design.
 
+- **A hero object stays big and bleeds, it is never boxed or shrunk.** On one continuous page the Cohescope hero watch first ended in a hard line at the hero's bottom ("smoother blend get the watch out properly since its one single page"); shrinking the cut-out to fit inside the hero drew "no keep the watch down and big, just let it bleed to next page" (2026-12-04). Cut the object out (a clean render on flat grey, then rembg), keep it large and low, and let it overflow the hero over the next section's top, with the page clipped only on x.
+
 ## Copy and truth
 
 - **Copy is direct and obvious, never a riddle.** Clever lines ("Be in the posts your buyers read", "Money moves only
