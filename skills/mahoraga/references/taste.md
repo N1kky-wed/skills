@@ -338,6 +338,8 @@ correction comes in, add it under the right heading with the project and date, a
 
 - **No status pills.** A small rounded pill with a coloured dot and a letter-spaced mono label ("● STATUS · RECRUITING") laid over a hero photo drew "dont do these kinds of pills" (Cohescope redesign, 2026-12-04). The same goes for tag pills over cards and pill-shaped step bars: say a category in plain text (a mono line like "Note 01 · Wearables") and leave pill shapes to real buttons.
 
+- **A framed shot is not a page in a frame.** LabX (a Dribbble hero drawn as one glass panel on a blurred blue photo) was built as glass panels floating on a fixed backdrop; first "make the main container a lil wider pls too much of background showing", then "remove the backdrop entirely i wnat it as one clean page" (Cohescope, 2026-12-04). Take a shot's panel, type, colour and objects, but build the site as one edge-to-edge page with sections split by hairlines; the presentation frame around a Dribbble shot is not part of the design.
+
 ## Copy and truth
 
 - **Copy is direct and obvious, never a riddle.** Clever lines ("Be in the posts your buyers read", "Money moves only
